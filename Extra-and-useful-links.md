@@ -17,3 +17,9 @@
 ***
 ## Miscellaneous
 * [Reproducible research](https://www.coursera.org/learn/reproducible-research) - Coursera course
+
+***
+## Cheatsheets
+* [dplyr](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+* [ggplot2](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
+* [Rmarkdown](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
