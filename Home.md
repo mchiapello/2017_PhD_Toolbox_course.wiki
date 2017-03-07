@@ -36,4 +36,4 @@ The course is divided on **four days**:
 ***
 
 > Class attendance will be registered by the teachers and the corresponding credits should be indicated in your end-of-the year creditization form.
-> Attendance certificates can be requested to [Andrea Genre](andrea.genre@unito.it) after the end of the course.
+> Attendance certificates can be requested to [Andrea Genre](mailto:andrea.genre@unito.it) after the end of the course.
