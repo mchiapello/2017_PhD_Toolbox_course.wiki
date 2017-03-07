@@ -15,11 +15,25 @@ The course is divided on **four days**:
 
 * [Day2](https://github.com/mchiapello/2017_PhD_Toolbox_course/wiki/Day2)
 
+    * Location: Aula 4, V. Accademia Albertina 13 [map](https://goo.gl/maps/wXxxaZ3v1BH2)
+
+    * Time:     9h00-18h00
+
 * [Day3](https://github.com/mchiapello/2017_PhD_Toolbox_course/wiki/Day3)
+
+    * Location: Aula 4, V. Accademia Albertina 13 [map](https://goo.gl/maps/wXxxaZ3v1BH2)
+
+    * Time:     9h00-18h00
 
 * [Day4](https://github.com/mchiapello/2017_PhD_Toolbox_course/wiki/Day4)
 
+    * Location: Aula informatizzata 5 - V. Carlo Alberto 10 [map](https://goo.gl/maps/ErpV3qFZ6352)
 
+    * Time:     10h30-14h30
+
+
+
+***
 
 > Class attendance will be registered by the teachers and the corresponding credits should be indicated in your end-of-the year creditization form.
 > Attendance certificates can be requested to [Andrea Genre](andrea.genre@unito.it) after the end of the course.
