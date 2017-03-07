@@ -1,0 +1,3 @@
+## Goals of Day3:
+
+*
