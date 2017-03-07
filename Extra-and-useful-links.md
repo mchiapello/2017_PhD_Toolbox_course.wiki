@@ -13,6 +13,7 @@
 * [Points of significance](http://www.nature.com/collections/qghhqm/pointsofsignificance)
 * [Reproducible research](https://cran.r-project.org/web/views/ReproducibleResearch.html) - CRAN Task View
 * [R bookdown](https://bookdown.org/) - collaborative book website
+* [Git guide](https://www.atlassian.com/git)
 
 ***
 ## Miscellaneous
