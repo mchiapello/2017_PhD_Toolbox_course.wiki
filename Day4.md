@@ -12,4 +12,8 @@
     * Push to or pull from a remote repository.
 
 * ###Reproducible Research with R###
-    * 
+    * How to set an Rmarkdown document
+    * Understand Rmarkdown elements
+    * Work with chunk, in-line code and plain text
+    * Set chunk parameters
+    * Output formats
