@@ -18,6 +18,7 @@
 ***
 ## Miscellaneous
 * [Reproducible research](https://www.coursera.org/learn/reproducible-research) - Coursera course
+* [Swirl](http://swirlstats.com/) - Learn R in R
 
 ***
 ## Cheatsheets
