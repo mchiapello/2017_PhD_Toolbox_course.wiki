@@ -1,1 +1,18 @@
-Links
+## Repositories:
+* [Teaching material](https://github.com/lgatto/TeachingMaterial) - from Laurent Gatto
+
+
+***
+## Papers:
+* [Ten Simple Rules for Taking Advantage of Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004947)
+* [Ten Simple Rules for Reproducible Computational Research](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285)
+
+***
+## Website
+* [Ten simple rules](http://collections.plos.org/ten-simple-rules)
+* [Points of significance](http://www.nature.com/collections/qghhqm/pointsofsignificance)
+* [Reproducible research](https://cran.r-project.org/web/views/ReproducibleResearch.html) - CRAN Task View
+
+***
+## Miscellaneous
+* [Reproducible research](https://www.coursera.org/learn/reproducible-research) - Coursera course
