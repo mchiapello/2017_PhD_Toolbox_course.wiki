@@ -1,4 +1,4 @@
-**PhD Toolbox couse**
+**PhD Toolbox course**
 
 Teachers: 
 * Dr. Stefano Ghignone (stefano.ghignone@ipsp.cnr.it)
