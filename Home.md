@@ -1,7 +1,7 @@
 # Welcome to the 2017_PhD_Toolbox_course wiki!
 
 
-This module is: <span style="color:red">BASIC MODULE</span>  - **Unix, R and reproducible research**, and it will be held in Turin between the 27th and the 30th of March 2017. 
+This module is: <span style="color:red">some text</span>  - **Unix, R and reproducible research**, and it will be held in Turin between the 27th and the 30th of March 2017. 
 
 The course is meant for all PhD Students from the Life Sciences and Systems Biology Department of the University of Turin, Italy.
 
