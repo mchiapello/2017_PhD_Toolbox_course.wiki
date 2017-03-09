@@ -1,11 +1,13 @@
 ## Repositories:
 * [Teaching material](https://github.com/lgatto/TeachingMaterial) - from Laurent Gatto
+* [Reproducible Research](https://github.com/KirstieJane/ReproducibleResearch)
 
 
 ***
 ## Papers:
 * [Ten Simple Rules for Taking Advantage of Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004947)
 * [Ten Simple Rules for Reproducible Computational Research](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285)
+* [The Practice of Reproducible Research](https://www.practicereproducibleresearch.org/#)
 
 ***
 ## Website
