@@ -16,6 +16,7 @@
 * [Reproducible research](https://cran.r-project.org/web/views/ReproducibleResearch.html) - CRAN Task View
 * [R bookdown](https://bookdown.org/) - collaborative book website
 * [Git guide](https://www.atlassian.com/git)
+* [R-bloggers](https://www.r-bloggers.com)
 
 ***
 ## Miscellaneous
