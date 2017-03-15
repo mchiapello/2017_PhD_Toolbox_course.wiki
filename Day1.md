@@ -1,6 +1,6 @@
 ## Goals of Day1:
 
-* ###Reproducible Research###
+* **Reproducible Research**
     * Understand what **Reproducible Research** means
     * Understand why is important to use **informatics tools**
     * Understand which informatics tools are available
