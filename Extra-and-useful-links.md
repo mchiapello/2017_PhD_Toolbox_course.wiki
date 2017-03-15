@@ -14,6 +14,7 @@
 * [Ten simple rules](http://collections.plos.org/ten-simple-rules)
 * [Points of significance](http://www.nature.com/collections/qghhqm/pointsofsignificance)
 * [Reproducible research](https://cran.r-project.org/web/views/ReproducibleResearch.html) - CRAN Task View
+* [ggplot2](http://ggplot2.org/)
 * [R bookdown](https://bookdown.org/) - collaborative book website
 * [Git guide](https://www.atlassian.com/git)
 * [R-bloggers](https://www.r-bloggers.com)
