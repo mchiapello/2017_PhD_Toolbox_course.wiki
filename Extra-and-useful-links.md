@@ -17,6 +17,7 @@
 * [R bookdown](https://bookdown.org/) - collaborative book website
 * [Git guide](https://www.atlassian.com/git)
 * [R-bloggers](https://www.r-bloggers.com)
+* [Open-source guideline](https://opensource.guide)
 
 ***
 ## Miscellaneous
