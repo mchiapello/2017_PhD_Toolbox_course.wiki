@@ -1,6 +1,6 @@
 ## Goals of Day2:
 
-* ###R introduction###
+* **R introduction**
     * Describe the purpose of the RStudio script, console, environment, and plot windows.
     * Organize files and directories for a set of analysis in an R Project.
     * Define the following terms as they relate to R: script, function, working directory, assign, object, variable.
@@ -15,7 +15,7 @@
     * Extract values from vectors in R.
     * Employ logic (i.e. TRUE, FALSE) to subset data in a vector.
 
-* ###Data frames###
+* **Data frames**
     * Describe what a data.frame is.
     * Summarize the contents of a dataframe in R.
     * Load external data from a .csv file into R.
