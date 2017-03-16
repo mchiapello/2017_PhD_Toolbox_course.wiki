@@ -17,6 +17,7 @@
 * [ggplot2](http://ggplot2.org/)
 * [R bookdown](https://bookdown.org/) - collaborative book website
 * [Git guide](https://www.atlassian.com/git)
+* [Try git](https://try.github.io/levels/1/challenges/1)
 * [R-bloggers](https://www.r-bloggers.com)
 * [Open-source guideline](https://opensource.guide)
 
