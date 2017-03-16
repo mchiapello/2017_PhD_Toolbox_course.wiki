@@ -28,6 +28,9 @@
 
 ***
 ## Cheatsheets
+* [UNIX](https://www.git-tower.com/learn/cheat-sheets/cli/command-line-cheat-sheet.zip)
 * [dplyr](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
 * [ggplot2](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
 * [Rmarkdown](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
+* [Git](https://www.git-tower.com/learn/cheat-sheets/git/git-cheat-sheet.zip)
+* [Version control workflow](https://www.git-tower.com/learn/cheat-sheets/vcs-workflow/workflow-of-version-control.zip)
