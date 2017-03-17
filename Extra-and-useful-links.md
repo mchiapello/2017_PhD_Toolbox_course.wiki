@@ -20,6 +20,7 @@
 * [Git guide](https://www.atlassian.com/git)
 * [Try git](https://try.github.io/levels/1/challenges/1)
 * [R-bloggers](https://www.r-bloggers.com)
+* [Open science website](http://ropensci.org/)
 * [Open-source guideline](https://opensource.guide)
 * [Data science competions](https://www.kaggle.com/)
 
