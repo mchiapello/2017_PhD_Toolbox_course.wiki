@@ -20,6 +20,7 @@
 * [Try git](https://try.github.io/levels/1/challenges/1)
 * [R-bloggers](https://www.r-bloggers.com)
 * [Open-source guideline](https://opensource.guide)
+* [Data science competions](https://www.kaggle.com/)
 
 ***
 ## Miscellaneous
