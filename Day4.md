@@ -11,8 +11,6 @@
     * Understand the benefits of an automated version control system.
     * Understand the basics of how Git works.
     * Create a GitHub account
-    * Tracking Changes
-    * Compare various versions of tracked files.
-    * Restore old versions of files
-    * Configure Git to ignore specific files
-    * Push to or pull from a remote repository.
+    * Create a remote repository
+    * Work with RStudio and git
+    * Create a pull request
