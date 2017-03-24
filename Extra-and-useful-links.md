@@ -16,6 +16,7 @@
 * [Reproducible research](https://cran.r-project.org/web/views/ReproducibleResearch.html) - CRAN Task View
 * [ggplot2](http://ggplot2.org/)
 * [ggplot2 gallery and examples](http://www.r-graph-gallery.com/portfolio/ggplot2-package/)
+* [ggplot2 visualization list](http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html]
 * [RMarkdown RStudio](http://rmarkdown.rstudio.com/authoring_basics.html)
 * [RMarkdown GitHub](https://guides.github.com/features/mastering-markdown/)
 * [R bookdown](https://bookdown.org/) - collaborative book website
