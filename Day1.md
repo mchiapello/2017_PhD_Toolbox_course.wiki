@@ -17,5 +17,4 @@
     * Viewing and Editing Files
     * Manipulating Files and Directories
     * File Packaging and Compression
-    * [Optional] Basic Bioinforamtics examples
-    * Exercises
+    * Basic Bioinformatics examples
