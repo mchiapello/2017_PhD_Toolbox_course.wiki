@@ -26,6 +26,7 @@
 * [Open science website](http://ropensci.org/)
 * [Open-source guideline](https://opensource.guide)
 * [Data science competions](https://www.kaggle.com/)
+* [Paper with R code](https://figshare.com/articles/Letter-value_plots_Boxplots_for_large_data/4748227/1)
 
 ***
 ## Miscellaneous
